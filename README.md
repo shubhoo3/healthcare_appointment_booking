@@ -1,18 +1,4 @@
-# React
-
-A modern React-based project utilizing the latest frontend technologies and tools for building responsive web applications.
-
-## 🚀 Features
-
-- **React 18** - React version with improved rendering and concurrent features
-- **Vite** - Lightning-fast build tool and development server
-- **Redux Toolkit** - State management with simplified Redux setup
-- **TailwindCSS** - Utility-first CSS framework with extensive customization
-- **React Router v6** - Declarative routing for React applications
-- **Data Visualization** - Integrated D3.js and Recharts for powerful data visualization
-- **Form Management** - React Hook Form for efficient form handling
-- **Animation** - Framer Motion for smooth UI animations
-- **Testing** - Jest and React Testing Library setup
+Build a simple Healthcare Appointment Booking Interface that allows users to view doctors, check their availability, and book an appointment.
 
 ## 📋 Prerequisites
 
